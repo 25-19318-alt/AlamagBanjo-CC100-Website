@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #a2c0da;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 20px;
+    background: #4a90e2;
+    color: white;
+    border-radius: 10px;
+}
+
+.header h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 1rem;
+}
+
+.image-container {
+    text-align: center;
+    margin: 20px auto;
+    width: fit-content;
+}
+
+img {
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+    border: 3px solid #4a90e2;
+    display: block;
+}
+
+.about {
+    background: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.about h2 {
+    color: #4a90e2;
+    margin-bottom: 15px;
+}
+
+.about p {
+    margin-bottom: 15px;
+}
+
+.classes {
+    background: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.classes h2 {
+    color: #4a90e2;
+    margin-bottom: 15px;
+}
+
+.hobby-details {
+    margin: 10px 0;
+}
+
+.hobby-item {
+    padding: 12px;
+    background: #e8f4ff;
+    border-radius: 8px;
+    cursor: pointer;
+    border-left: 4px solid #4a90e2;
+    font-size: 1.1rem;
+    list-style: none;
+}
+
+.hobby-item:hover {
+    background: #4a90e2;
+    color: white;
+}
+
+.gif-container {
+    text-align: center;
+    padding: 15px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.hobby-gif {
+    max-width: 600px; 
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    border: 2px solid #4a90e2;
+}
+
+.contact {
+    text-align: center;
+    margin-top: 30px;
+    padding: 20px;
+    background: #4a90e2;
+    color: white;
+    border-radius: 10px;
+}
